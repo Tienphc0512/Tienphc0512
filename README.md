@@ -11,9 +11,6 @@ BSc in Information Technology – Hoa Sen University
 
 Actively seeking my next challenge, continuously learning and improving my skills, and looking forward to contributing to meaningful software projects.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Tienphc0512-181717?style=flat-square&logo=github)](https://github.com/Tienphc0512)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](http://www.linkedin.com/in/phan-cam-tien-34a084312)
-[![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:phengtin0512@gmail.com)
 
 </div>
 
@@ -95,9 +92,7 @@ Developed a React Native e-commerce application for wholesale and retail custome
 ### 🌐 CONNECT WITH ME
 
 [![GitHub](https://img.shields.io/badge/GitHub-Tienphc0512-181717?style=flat-square&logo=github)](https://github.com/Tienphc0512)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Phan_Cam_Tien-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/phan-tien-34a084312/)
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](http://www.linkedin.com/in/phan-cam-tien-34a084312)
 [![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:phengtin0512@gmail.com)
 
 *Always learning. Always building. Always looking for new opportunities.*
