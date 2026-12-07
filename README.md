@@ -80,9 +80,9 @@ Developed a React Native e-commerce application for wholesale and retail custome
 
 | Project | Description | Technologies |
 |---|---|---|
-| DevOps Graduation Project | Designed a DevOps infrastructure for a personal finance application, implementing automated CI/CD, Kubernetes deployment, monitoring, centralized logging, and Telegram alerting. | Docker, GitLab CI/CD, K3s, Prometheus, Grafana, Loki |
-| Medical Inventory Management System | Developed a full-stack medical inventory platform with inventory, supplier, quotation, and warehouse management. Implemented REST APIs, JWT authentication, reporting dashboards, and PDF/Excel exports as part of a four-person team. | React, Express.js, PostgreSQL |
-| Smart Farming IoT System | Built a solo smart irrigation and environmental monitoring system with real-time communication between IoT devices, backend services, and a mobile application. | Node.js, MQTT, MySQL, Arduino/ESP, React Native, Docker |
+| DevOps Graduation Project  https://github.com/Tienphc0512/DevOps-Projects---Graduation.git | Designed a DevOps infrastructure for a personal finance application, implementing automated CI/CD, Kubernetes deployment, monitoring, centralized logging, and Telegram alerting. | Docker, GitLab CI/CD, K3s, Prometheus, Grafana, Loki |
+| Medical Inventory Management System   https://github.com/Tienphc0512/DACNA.git | Developed a full-stack medical inventory platform with inventory, supplier, quotation, and warehouse management. Implemented REST APIs, JWT authentication, reporting dashboards, and PDF/Excel exports as part of a four-person team. | React, Express.js, PostgreSQL |
+| Smart Farming IoT System  https://github.com/Tienphc0512/smart-farming-iot-gatewa.git | Built a solo smart irrigation and environmental monitoring system with real-time communication between IoT devices, backend services, and a mobile application. | Node.js, MQTT, MySQL, Arduino/ESP, React Native, Docker |
 | AI Agent Workflow Automation | Integrated an open-source AI agent with GitHub and Telegram using DeepSeek. Deployed the agent as a Docker-based service on Render with webhook integration. | Docker, Telegram, GitHub, DeepSeek |
 
 ---
