@@ -21,12 +21,15 @@ Actively seeking my next challenge, continuously learning and improving my skill
 ### 💼 Experience
 
 **Full-stack Developer – Seprinder | 2026**
+
 Worked on full-stack web application development, mainly using JavaScript, Next.js, Node.js, Express.js, PostgreSQL, and Prisma. Integrated and utilized AI agents to support coding, debugging, and software development workflows.
 
 **DevOps Intern – SparkMinds JSC | 2025**
+
 Independently explored and learned DevOps practices through hands-on exercises, working with Docker, Docker Compose, GitLab CI/CD, GitLab Runner, and Ansible to containerize applications, automate CI/CD pipelines, provision servers, and deploy multi-service applications across multiple environments.
 
 **Dev Intern – An Tin Import Export Trading Service Co., Ltd | 2025**
+
 Developed a React Native e-commerce application for wholesale and retail customers to browse and order the company's protective equipment, using PostgreSQL for data management.
 
 ### 🧩 Technology Stack
