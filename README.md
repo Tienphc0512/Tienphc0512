@@ -32,6 +32,7 @@ Independently explored and learned DevOps practices through hands-on exercises, 
 
 Developed a React Native e-commerce application for wholesale and retail customers to browse and order the company's protective equipment, using PostgreSQL for data management.
 
+---
 ### 🧩 Technology Stack
 
 **Programming Languages**
