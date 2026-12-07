@@ -79,7 +79,6 @@ Actively seeking my next challenge, continuously learning and improving my skill
 | DevOps Graduation Project | Designed a DevOps infrastructure for a personal finance application, implementing automated CI/CD, Kubernetes deployment, monitoring, centralized logging, and Telegram alerting. | Docker, GitLab CI/CD, K3s, Prometheus, Grafana, Loki |
 | Medical Inventory Management System | Developed a full-stack medical inventory platform with inventory, supplier, quotation, and warehouse management. Implemented REST APIs, JWT authentication, reporting dashboards, and PDF/Excel exports as part of a four-person team. | React, Express.js, PostgreSQL |
 | Smart Farming IoT System | Built a solo smart irrigation and environmental monitoring system with real-time communication between IoT devices, backend services, and a mobile application. | Node.js, MQTT, MySQL, Arduino/ESP, React Native, Docker |
-Developed a solo end-to-end smart irrigation and environmental monitoring system. Built an IoT Gateway to enable real-time bidirectional communication between hardware devices, backend services, and a mobile application. Implemented automatic and manual irrigation, soil-moisture monitoring, and scheduled watering.
 | AI Agent Workflow Automation | Integrated an open-source AI agent with GitHub and Telegram using DeepSeek. Deployed the agent as a Docker-based service on Render with webhook integration. | Docker, Telegram, GitHub, DeepSeek |
 
 ---
