@@ -1,21 +1,30 @@
 
 <div align="center">
 
-# Hi 👋, I'm Phan Cam Tien
+# Hi 👋, I'm Tien
 
-### Backend Developer | Java & Spring Boot
+### Backend Developer | DevOps Enthusiast
 
-**Currently open to new opportunities!**
+**Currently open to Backend Development & DevOps Opportunities!**
+
+  BSc in Information Technology
 
 Actively seeking my next challenge, continuously learning and improving my skills, and looking forward to contributing to meaningful software projects.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Tienphc0512-181717?style=flat-square&logo=github)](https://github.com/Tienphc0512)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/phan-tien-34a084312/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](http://www.linkedin.com/in/phan-cam-tien-34a084312)
 [![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:phengtin0512@gmail.com)
 
 </div>
 
 ---
+###💼 Experience
+
+Full-stack Developer – Seprinder | 2026
+
+DevOps Intern – SparkMinds JSC | 2025
+
+Dev Intern – An Tin Import Export Trading Service Co., Ltd | 2025
 
 ### 🧩 Technology Stack
 
@@ -65,12 +74,13 @@ Actively seeking my next challenge, continuously learning and improving my skill
 
 ### 🚀 Featured Projects
 
-| Project | Technologies |
+| Project | Description | Technologies |
 |---|---|
-| Medical Inventory – Java Backend | Java, Spring Boot, Spring Security, JWT, PostgreSQL |
-| Medical Inventory – Full Stack | React, Express.js, PostgreSQL |
-| Smart Farming IoT Gateway | Node.js, MQTT, MySQL, Arduino/ESP |
-| AI Agent Workflow Automation | Docker, Telegram, GitHub, DeepSeek |
+| DevOps Graduation Project | Designed a DevOps infrastructure for a personal finance application, implementing automated CI/CD, Kubernetes deployment, monitoring, centralized logging, and Telegram alerting. | Docker, GitLab CI/CD, K3s, Prometheus, Grafana, Loki |
+| Medical Inventory Management System | Developed a full-stack medical inventory platform with inventory, supplier, quotation, and warehouse management. Implemented REST APIs, JWT authentication, reporting dashboards, and PDF/Excel exports as part of a four-person team. | React, Express.js, PostgreSQL |
+| Smart Farming IoT System | Built a solo smart irrigation and environmental monitoring system with real-time communication between IoT devices, backend services, and a mobile application. | Node.js, MQTT, MySQL, Arduino/ESP, React Native, Docker |
+Developed a solo end-to-end smart irrigation and environmental monitoring system. Built an IoT Gateway to enable real-time bidirectional communication between hardware devices, backend services, and a mobile application. Implemented automatic and manual irrigation, soil-moisture monitoring, and scheduled watering.
+| AI Agent Workflow Automation | Integrated an open-source AI agent with GitHub and Telegram using DeepSeek. Deployed the agent as a Docker-based service on Render with webhook integration. | Docker, Telegram, GitHub, DeepSeek |
 
 ---
 
